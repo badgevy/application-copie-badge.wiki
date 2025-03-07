@@ -9,7 +9,7 @@ Utilisation d’un service professionnel
 
     Expérience et fiabilité : Faire appel à un professionnel spécialisé dans la copie badge immeuble vous assure une reproduction conforme et sécurisée.
     Procédure encadrée : Ces services garantissent le respect des normes en vigueur et proposent souvent des garanties en cas de dysfonctionnement.
-    Exemple pratique : Des entreprises spécialisées comme ReBadge® ou d’autres prestataires locaux offrent des services rapides et efficaces pour dupliquer un badge.
+    Exemple pratique : Des entreprises spécialisées comme[Badge Minute](badge-minute.fr)  ou d’autres prestataires locaux offrent des services rapides et efficaces pour dupliquer un badge.
 
 Copie avec un smartphone NFC
 
